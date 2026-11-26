@@ -52,7 +52,7 @@ namespace ChatClient
             grpConnection.Controls.Add(lblServer);
             grpConnection.Location = new Point(12, 8);
             grpConnection.Name = "grpConnection";
-            grpConnection.Size = new Size(720, 85);
+            grpConnection.Size = new Size(745, 85);
             grpConnection.TabIndex = 0;
             grpConnection.TabStop = false;
             grpConnection.Text = "Baglanti";
@@ -118,7 +118,7 @@ namespace ChatClient
             //
             btnDisconnect.Location = new Point(620, 20);
             btnDisconnect.Name = "btnDisconnect";
-            btnDisconnect.Size = new Size(90, 28);
+            btnDisconnect.Size = new Size(110, 28);
             btnDisconnect.TabIndex = 4;
             btnDisconnect.Text = "Baglantiyi Kes";
             btnDisconnect.UseVisualStyleBackColor = true;
@@ -205,7 +205,7 @@ namespace ChatClient
             //
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(744, 450);
+            ClientSize = new Size(770, 450);
             Controls.Add(btnSend);
             Controls.Add(txtMessage);
             Controls.Add(cmbTarget);

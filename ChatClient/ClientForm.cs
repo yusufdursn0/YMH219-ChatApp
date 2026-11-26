@@ -190,9 +190,11 @@ namespace ChatClient
 
         private void AddLine(string text, Color color)
         {
+            // AppendText kullaninca renkler kayiyordu, SelectedText ile ekliyoruz
             rtbMessages.SelectionStart = rtbMessages.TextLength;
+            rtbMessages.SelectionLength = 0;
             rtbMessages.SelectionColor = color;
-            rtbMessages.AppendText(text + Environment.NewLine);
+            rtbMessages.SelectedText = text + "\n";
             rtbMessages.ScrollToCaret();
         }
 
